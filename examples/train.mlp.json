@@ -1,0 +1,21 @@
+{
+  "source": "data/dataset.csv",
+  "target": "target",
+  "task": "regression",
+  "model": "mlp",
+  "epochs": 100,
+  "batchSize": 32,
+  "lr": 0.001,
+  "layers": 3,
+  "hidden": 128,
+  "dropout": 0.2,
+  "optimizer": "adam",
+  "valSplit": 0.2,
+  "testSplit": 0.1,
+  "normalize": true,
+  "device": "cpu",
+  "seed": 42,
+  "earlyStopping": true,
+  "patience": 15,
+  "splitMode": "random"
+}

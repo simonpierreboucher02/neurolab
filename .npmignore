@@ -1,0 +1,12 @@
+src/
+.eslintrc.json
+tsconfig.json
+.gitignore
+.neurolab/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+jest.config.ts
+__pycache__/
+*.pyc

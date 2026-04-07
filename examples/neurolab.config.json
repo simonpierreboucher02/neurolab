@@ -1,0 +1,23 @@
+{
+  "dataDir": "data",
+  "runsDir": ".neurolab/runs",
+  "exportsDir": "exports",
+  "modelsDir": "models",
+  "plotsDir": "plots",
+  "defaultDevice": "cpu",
+  "defaultSeed": 42,
+  "defaultBackend": "pytorch",
+  "plotting": {
+    "defaultWidth": 80,
+    "defaultHeight": 15
+  },
+  "ai": {
+    "provider": "anthropic",
+    "model": "claude-opus-4-6",
+    "safeMode": true
+  },
+  "cache": {
+    "enabled": true,
+    "dir": ".neurolab/cache"
+  }
+}

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.neurolab/
+*.tsbuildinfo
+.env
+.env.*
+*.log
+coverage/
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+python_backend/__pycache__/
+python_backend/.venv/
